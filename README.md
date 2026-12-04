@@ -1,7 +1,5 @@
 # [KDD 2027] Matryoshka Dataset Distillation: You Only Distill Once
 
-This repository provides the DM-based implementation of **One-shot Lossless Dataset Distillation (OLDD)**, jointly optimizing nested synthetic datasets with **1, 10, and 50 images per class (IPC)**.
-
 ## Installation
 
 Use Python 3.9-3.12. Install PyTorch and torchvision for your hardware, then install the dependencies. For CUDA 12.8:
