@@ -1,0 +1,6 @@
+# Tested with the matched PyTorch / torchvision pair below.
+# Install the appropriate CPU/CUDA wheels first; see README.md.
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.0.2
+scipy==1.13.1

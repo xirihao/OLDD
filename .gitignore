@@ -1,0 +1,29 @@
+# Downloaded datasets and generated experiment outputs
+KDD27_Final.pdf
+data/
+outputs/
+result/
+results/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.mat
+*.zip
+*.tar
+*.tar.gz
+*.log
+
+# Python environments, caches, and local editor configuration
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
