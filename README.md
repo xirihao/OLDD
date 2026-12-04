@@ -11,7 +11,7 @@ python -m pip install -r requirements.txt
 
 ## Datasets
 
-MNIST, FashionMNIST, SVHN, CIFAR10, and CIFAR100 are downloaded automatically to `./data`.
+Datasets are downloaded automatically to `./data`.
 
 ## Usage
 
