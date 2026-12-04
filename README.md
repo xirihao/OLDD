@@ -27,10 +27,6 @@ Change `--dataset` to use another dataset. Results and generated synthetic data 
 
 Our code is built upon [Dataset Condensation](https://github.com/VICO-UoE/DatasetCondensation). Thanks!
 
-## License
-
-Released under the [MIT License](LICENSE).
-
 ## Citation
 
 If you find this work useful, please cite our paper:
